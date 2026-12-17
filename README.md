@@ -1,18 +1,16 @@
 # SauceDemo.Exam.De08 — Đề 08: Sidebar Menu, Logout & Session Guard
 
-[![Automated Tests CI](https://github.com/<GITHUB_OWNER>/<REPO_NAME>/actions/workflows/tests.yml/badge.svg)](https://github.com/<GITHUB_OWNER>/<REPO_NAME>/actions/workflows/tests.yml)
-
-> **Lưu ý nộp bài:** Thay `<GITHUB_OWNER>/<REPO_NAME>` ở dòng badge trên bằng tên tài khoản/tổ chức và tên repository GitHub thật của nhóm trước khi push lên `main`.
+[![Automated Tests CI](https://github.com/huyptstb-02239/SauceDemo-Exam-De8/actions/workflows/tests.yml/badge.svg)](https://github.com/<GITHUB_OWNER>/<REPO_NAME>/actions/workflows/tests.yml)
 
 ## 1. Giới thiệu
 - **Môn học:** Kiểm thử nâng cao cùng AI (.NET) — FPT Polytechnic
 - **Mã đề:** `DE-08` — Kiểm thử Menu Điều hướng (Burger Menu), Đăng xuất (Logout) & Bảo vệ Phiên (Session Guard)
 - **Hệ thống kiểm thử:** `https://www.saucedemo.com/`
 - **Thành viên nhóm (4 người):**
-  - **Thành viên 1 (Architect / POM):** `<Họ và tên Thành viên 1>` (`<MSSV>`) — Thiết kế `BasePage`, `LoginPage`, `SidebarMenu`, `InventoryPage` và chuẩn hóa locator `private`.
-  - **Thành viên 2 (Automation & Explicit Wait):** `<Họ và tên Thành viên 2>` (`<MSSV>`) — Tái cấu trúc `LegacySessionTests`, loại bỏ toàn bộ `Thread.Sleep` bằng `WebDriverWait`.
-  - **Thành viên 3 (Data-Driven, Parallel & Report):** `<Họ và tên Thành viên 3>` (`<MSSV>`) — Cấu hình `appsettings.json`, `TestData/protected_routes.json` (6 route), `[Parallelizable(ParallelScope.Fixtures)]`, logging, `.trx` và chụp ảnh lỗi.
-  - **Thành viên 4 (AI Audit, Git PR, CI/CD & Docs):** `<Họ và tên Thành viên 4>` (`<MSSV>`) — Thẩm định `AI_Generated_Draft.cs`, lập `AI_Audit_Report.md`, hoàn thiện GitHub Actions CI, quản lý Git PR và `README.md`.
+  - **Thành viên 1 (Architect / POM):** `<Nguyễn Bá Hoàng Tân>` (`<TB02352>`) — Thiết kế `BasePage`, `LoginPage`, `SidebarMenu`, `InventoryPage` và chuẩn hóa locator `private`.
+  - **Thành viên 2 (Automation & Explicit Wait):** `<Nguyễn Anh Khoa>` (`<TB02280>`) — Tái cấu trúc `LegacySessionTests`, loại bỏ toàn bộ `Thread.Sleep` bằng `WebDriverWait`.
+  - **Thành viên 3 (Data-Driven, Parallel & Report):** `<Hoàng Văn Bình>` (`<TB02200>`) — Cấu hình `appsettings.json`, `TestData/protected_routes.json` (6 route), `[Parallelizable(ParallelScope.Fixtures)]`, logging, `.trx` và chụp ảnh lỗi.
+  - **Thành viên 4 (AI Audit, Git PR, CI/CD & Docs):** `<Phạm Trần Sơn Huy>` (`<TB02239>`) — Thẩm định `AI_Generated_Draft.cs`, lập `AI_Audit_Report.md`, hoàn thiện GitHub Actions CI, quản lý Git PR và `README.md`.
 
 ## 2. Công nghệ & Kiến trúc thư mục
 - .NET 8 / C# (`net8.0`)
